@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Binay Adhikari</title>
+		<link rel="stylesheet" href="portfolio.css" />
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="container header-inner">
+				<a class="logo" href="#">
+					<img id="profilePhoto" src="profile.jpg" alt="Binay Adhikari" onerror="this.src='profile.png'" />
+					<span>Binay Adhikari</span>
+				</a>
+				<button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+				<nav class="site-nav">
+					<a href="#about">About</a>
+					<a href="#projects">Projects</a>
+					<a href="#contact">Contact</a>
+					<button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+				</nav>
+			</div>
+		</header>
+
+		<main>
+			<section class="hero">
+				<div class="container hero-inner">
+					<img class="hero-photo" src="profile.jpg" alt="Binay Adhikari" onerror="this.src='profile.png'" />
+					<div>
+						<h1>Hi, I’m Binay Adhikari</h1>
+						<p class="lead">I build modern, accessible web experiences.</p>
+						<p>
+							<a class="btn" href="#projects">See my work</a>
+							<a class="btn btn-outline" href="https://www.linkedin.com/in/binay-adhikari-a50309314/">Get in touch</a>
+						</p>
+					</div>
+				</div>
+			</section>
+
+			<section id="about" class="container about">
+				<h2>About</h2>
+				<p>
+					Short bio goes here. Describe what you do, tools you use, and the
+					problems you enjoy solving.
+				</p>
+			</section>
+
+			<section id="projects" class="container projects">
+				<h2>Projects</h2>
+				<div class="grid">
+					<article class="card" data-title="Project One" data-desc="A short description of project one." data-link="#">
+						<div class="card-media" aria-hidden="true"></div>
+						<h3>Project One(soon)</h3>
+						<p>Brief summary of the project.</p>
+						<p><button class="btn btn-sm open-project">View</button></p>
+					</article>
+
+					<article class="card" data-title="Project Two" data-desc="A short description of project two." data-link="#">
+						<div class="card-media" aria-hidden="true"></div>
+						<h3>Project Two(soon)</h3>
+						<p>Brief summary of the project.</p>
+						<p><button class="btn btn-sm open-project">View</button></p>
+					</article>
+
+					<article class="card" data-title="Project Three" data-desc="A short description of project three." data-link="#">
+						<div class="card-media" aria-hidden="true"></div>
+						<h3>Project Three(soon)</h3>
+						<p>Brief summary of the project.</p>
+						<p><button class="btn btn-sm open-project">View</button></p>
+					</article>
+				</div>
+			</section>
+
+			<section id="contact" class="container contact">
+				<h2>Contact</h2>
+				<form id="contactForm">
+					<label>
+						Name
+						<input name="name" required />
+					</label>
+					<label>
+						Email
+						<input name="email" type="email" required />
+					</label>
+					<label>
+						Message
+						<textarea name="message" rows="4" required></textarea>
+					</label>
+					<p>
+						<button class="btn" type="submit">Send</button>
+					</p>
+				</form>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div class="container">
+				<small>© <span id="year"></span> Binay Adhikari — Built with HTML, CSS & JS</small>
+			</div>
+		</footer>
+
+		<div class="modal" id="projectModal" aria-hidden="true">
+			<div class="modal-content">
+				<button class="modal-close" aria-label="Close">✕</button>
+				<h3 id="modalTitle"></h3>
+				<p id="modalDesc"></p>
+				<p><a id="modalLink" class="btn" href="#">Open project</a></p>
+			</div>
+		</div>
+
+		<script src="portfolio.js"></script>
+	</body>
+</html>
+
